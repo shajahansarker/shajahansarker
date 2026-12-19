@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi, I'm Shajahan 👋
 
-<!--
-**shajahansarker/shajahansarker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm the founder of **[Matra Academy](https://matraacademy.com)**, a free Bangla-language exam-prep platform for SSC and HSC students in Bangladesh.
 
-Here are some ideas to get you started:
+## 🚀 What I'm building
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Matra Academy brings board-exam practice into one place, and keeps it free:
+
+- 📚 Past board questions, sorted by subject, year and education board
+- 📝 Topic-based notes in simple Bangla, with textbook page references
+- ✅ Multiple-choice questions with answers and explanations
+- ✍️ Creative (srijonshil) questions with part-by-part answers
+- ⏱️ Timed model tests with instant results
+- 🎓 Admission test preparation and an admission calendar
+
+So far: **870+ topic notes**, **2,300+ MCQs** and **53 subjects** across SSC and HSC.
+
+## 🤝 Connect
+
+- 🌐 [matraacademy.com](https://matraacademy.com)
+- 💼 [LinkedIn](https://www.linkedin.com/in/md-shajahan-sarker)
+- 📍 Bangladesh
