@@ -17,6 +17,8 @@ So far: **870+ topic notes**, **2,300+ MCQs** and **53 subjects** across SSC and
 
 ## 🤝 Connect
 
-- 🌐 [matraacademy.com](https://matraacademy.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/md-shajahan-sarker)
+- 🌐 Website: [matraacademy.com](https://matraacademy.com)
+- ▶️ YouTube: [@MatraAcademy](https://www.youtube.com/@MatraAcademy)
+- 📘 Facebook: [MatraAcademyBD](https://www.facebook.com/MatraAcademyBD)
+- 💼 LinkedIn: [md-shajahan-sarker](https://www.linkedin.com/in/md-shajahan-sarker)
 - 📍 Bangladesh
